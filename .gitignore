@@ -1,0 +1,58 @@
+# Bytecode files
+*.beam
+
+# Generated files
+_build/
+priv/
+
+# Mix artifacts
+mix.lock
+
+# Rust build artifacts
+native/fastset_nif/target/
+native/fastset_nif/Cargo.lock
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Logs
+*.log
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+
+# Dependency directories
+deps/
+node_modules/
+
+# Optional npm cache directory
+.npm
+
+# Optional REPL history
+.iex_history
+
+# Rust binary artifacts
+/target/
